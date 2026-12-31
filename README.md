@@ -10,6 +10,7 @@ I'm a software developer and Management Information Systems student in Istanbul.
 - **[eval-delta](https://github.com/mertefekurt/eval-delta)**: compares two LLM evaluation runs and finds regressions hidden by the average.
 - **[llm-replay-proxy](https://github.com/mertefekurt/llm-replay-proxy)**: records and replays LLM API calls so tests can run offline.
 - **[agent-trace-lint](https://github.com/mertefekurt/agent-trace-lint)**: finds loops, protocol errors, and risky commands in agent traces.
+- **[recordlint](https://github.com/mertefekurt/recordlint)**: checks short text records against small sets of rules.
 - **[PixelMorph](https://github.com/mertefekurt/pixelmorph)**: a desktop app that sorts the pixels of an image.
 - **[Chocolate Ratings Dashboard](https://mertefekurt.github.io/MIS029-Chocolate-Dashboard/)**: chocolate reviews explored with R and Plotly.
 
